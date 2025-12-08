@@ -1,1 +1,1 @@
-# RAHAMN-MD-SOHANUR
+"This is a Library Management System in C that solves real book-tracking problems. It lets librarians add, search, issue, and return books through a simple menu. All data saves to a file automatically, so records persist between uses. It demonstrates my understanding of data structures, file handling, and user interfaces in C programming."
